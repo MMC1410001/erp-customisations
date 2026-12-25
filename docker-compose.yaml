@@ -1,0 +1,13 @@
+services:
+  email-service:
+    # Build the Docker image from the Dockerfile in the current directory (.)
+    build: .
+    
+    ports:
+      - "8012:8012"
+      
+    # Load environment variables from the .env file on the server
+    env_file:
+      - .env
+      
+    restart: unless-stopped

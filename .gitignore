@@ -1,0 +1,17 @@
+*.env
+venv/
+__pycache__/
+accounts_key.json
+check.py 
+deepgram_diarize.py
+diarize.py
+fireflies.py
+deepgram_prerecorded.py
+diarized_transcript.txt
+gmail.py
+acmevoice_mr.py
+main.py
+qdrant.py
+speaker_analytics.txt
+transcript_data.json
+validate.py
